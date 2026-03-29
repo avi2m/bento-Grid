@@ -1,0 +1,227 @@
+@font-face {
+    font-family: newfont;
+    src: url(./bento-grid-main/bento-grid-main/assets/fonts/DMSans-Italic-VariableFont_opsz\,wght.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: newfont;
+}
+
+.bento {
+  display: grid;
+  gap: 1rem;
+  padding: 2rem;
+
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 220px 180px 200px;;
+
+  grid-template-areas:
+    "left  main  main  right"
+    "write manage schedule right"
+    "write stats grow grow";
+}
+.left {
+  grid-area: left;
+}
+
+.main {
+  grid-area: main;
+}
+
+.right {
+  grid-area: right;
+}
+
+.write {
+  grid-area: write;
+}
+
+.manage {
+  grid-area: manage;
+}
+
+.schedule {
+  grid-area: schedule;
+}
+
+.stats {
+  grid-area: stats;
+}
+
+.grow {
+  grid-area: grow;
+}
+
+.card {
+  border-radius: 20px;
+  padding: 1.5rem;
+  font-weight: 600;
+  background: #f5f5f5;
+}
+
+/* Example colors (like your design) */
+.main {
+  background: linear-gradient(135deg, #6b4eff, #8a6cff);
+  color: white;
+}
+
+.right {
+  background: #dcd3ff;
+}
+
+.write {
+  background: #ffc86b;
+}
+
+.grow {
+  background: linear-gradient(135deg, #6b4eff, #8a6cff);
+  color: white;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+.bento .write img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.bento .right img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.bento .right h1{
+    font-size: 1.5rem;
+
+}
+
+.bento .post img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.bento .manage h1{
+     font-size: 1.5rem;
+} 
+
+.grow{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}   
+
+.bento .growth img{
+   height: 100%;
+ object-fit: cover;
+    
+}
+
+.statsimg img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.schedule {
+  display: flex;
+  flex-direction: column;
+gap: 0.4rem;
+}
+
+.scheduleimg {
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.scheduleimg img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+
+}
+
+.schedule h1 {
+  font-size: 1.2rem;
+}
+
+.left{
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.leftimg {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.leftimg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.left h1 {
+    font-size: 1.5rem;
+}   
+
+
+.ratingimg{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .bento {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+
+    grid-template-areas:
+      "main"
+      "left"
+      "right"
+      "write"
+      "manage"
+      "schedule"
+      "stats"
+      "grow";
+  }
+
+   .bento {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .card {
+    padding: 1rem;
+    border-radius: 16px;
+  }
+
+  .card h1 {
+    font-size: 1.2rem;
+  }
+}
